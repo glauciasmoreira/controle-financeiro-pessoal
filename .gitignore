@@ -1,0 +1,8 @@
+# Dados pessoais — não subir para o GitHub
+*.db
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
